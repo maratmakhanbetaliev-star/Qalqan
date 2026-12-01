@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "official": ["kaspi.kz", "halykbank.kz", "egov.kz", "gov.kz"],
+  "brands": ["kaspi", "halyk", "egov"],
+  "riskyTlds": ["top", "xyz", "online", "site"],
+  "blockedNumbers": ["+77000000000"],
+  "keywords": [
+    { "stem": "безопасный счет", "weight": 45, "types": ["GOV_IMPERSONATION"] },
+    { "stem": "код", "weight": 30, "types": ["CARD", "MESSENGER"] }
+  ]
+}

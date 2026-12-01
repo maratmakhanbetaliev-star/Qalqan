@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Qalqan</string>
+    <string name="slogan">Ақша кетпей тұрып қорғаймыз</string>
+    <string name="link_gate_label">Qalqan арқылы ашу</string>
+    <string name="share_check_label">Qalqan-да тексеру</string>
+    <string name="back">Артқа</string>
+    <string name="attention" translatable="false">Attention</string>
+
+    <!-- navigation -->
+    <string name="nav_home">Басты</string>
+    <string name="nav_check">Тексеру</string>
+    <string name="nav_family">Отбасы</string>
+    <string name="nav_settings">Баптаулар</string>
+
+    <!-- attention levels -->
+    <string name="level_safe">Қауіпсіз</string>
+    <string name="level_suspicious">Күдікті</string>
+    <string name="level_dangerous">Қауіпті</string>
+    <string name="level_fraud">Алаяқтық</string>
+
+    <!-- fraud types -->
+    <string name="type_phone">Телефон алаяқтығы</string>
+    <string name="type_sms">SMS-фишинг</string>
+    <string name="type_web">Интернет-фишинг</string>
+    <string name="type_messenger">WhatsApp / Telegram</string>
+    <string name="type_card">Банк картасы</string>
+    <string name="type_fake_account">Жалған аккаунт</string>
+    <string name="type_job">Жұмыс алаяқтығы</string>
+    <string name="type_investment">Инвестициялық алаяқтық</string>
+    <string name="type_crypto">Криптовалюта алаяқтығы</string>
+    <string name="type_giveaway">Ұтыс / Giveaway</string>
+    <string name="type_qr">QR-код алаяқтығы</string>
+    <string name="type_delivery">Жеткізу қызметі атынан</string>
+    <string name="type_gov">Мемлекеттік орган атынан</string>
+    <string name="type_phone_desc">Нөмір қоңырау шалынбай тұрып тексеріледі</string>
+    <string name="type_sms_desc">SMS мәтіні мен сілтемесі</string>
+    <string name="type_web_desc">Ашылатын сілтеменің домені</string>
+    <string name="type_messenger_desc">Код сұрау, ақша сұрау</string>
+    <string name="type_card_desc">CVV, карта нөмірі, SMS-код сұрау</string>
+    <string name="type_fake_account_desc">Туыс атынан шұғыл ақша сұрау</string>
+    <string name="type_job_desc">Алдын ала төлем, «оңай табыс»</string>
+    <string name="type_investment_desc">Кепілді жоғары пайда уәдесі</string>
+    <string name="type_crypto_desc">Белгісіз биржа, USDT аудару</string>
+    <string name="type_giveaway_desc">«Ұттыңыз» деп комиссия талап ету</string>
+    <string name="type_qr_desc">QR ішіндегі сілтеме</string>
+    <string name="type_delivery_desc">Курьер атынан сілтеме мен төлем</string>
+    <string name="type_gov_desc">Полиция, ҰҚК, салық атынан қорқыту</string>
+    <string-array name="next_types">
+        <item>Интернет-дүкен</item>
+        <item>Романтикалық</item>
+        <item>Жылжымайтын мүлік</item>
+        <item>Құжат</item>
+        <item>Техқолдау</item>
+        <item>Жеке деректер</item>
+        <item>Deepfake</item>
+        <item>Email</item>
+        <item>Кредит</item>
+    </string-array>
+
+    <!-- channels -->
+    <string name="ch_sms">SMS</string>
+    <string name="ch_messenger">Мессенджер</string>
+    <string name="ch_call">Қоңырау</string>
+    <string name="ch_browser">Сілтеме</string>
+    <string name="ch_qr">QR</string>
+    <string name="ch_manual">Қолмен</string>
+
+    <!-- home -->
+    <string name="home_protected">Қорғау қосулы</string>
+    <string name="home_partial">Қорғау толық емес</string>
+    <string name="home_fix">Баптау</string>
+    <string name="home_today">Бүгін %1$d хабарлама тексерілді</string>
+    <string name="status_on">Қосулы</string>
+    <string name="status_off">Өшірулі</string>
+    <string name="home_recent">Соңғы ескертулер</string>
+    <string name="home_empty">Әзірге қауіп жоқ. Qalqan фонда бақылап тұр.</string>
+    <string name="action_check_text">Мәтін</string>
+    <string name="action_scan_qr">QR</string>
+    <string name="action_check_link">Сілтеме</string>
+
+    <!-- check -->
+    <string name="check_title">Хабарламаны тексеру</string>
+    <string name="check_types_link">13 алаяқтық түрін таниды</string>
+    <string name="check_hint">Күдікті SMS не хатты осында қойыңыз</string>
+    <string name="check_paste">Қою</string>
+    <string name="check_clear">Тазалау</string>
+    <string name="check_type">Түрі: %1$s</string>
+    <string name="check_type_none">анықталмады</string>
+    <string name="advice_fraud">Жауап бермеңіз, кодты ешкімге айтпаңыз, сілтемені ашпаңыз.</string>
+    <string name="advice_dangerous">Сілтемені ашпаңыз. Жіберушіні ресми нөмір арқылы тексеріңіз.</string>
+    <string name="advice_suspicious">Асықпаңыз. Сілтеме мен нөмірді тексеріп алыңыз.</string>
+    <string name="advice_safe">Қауіп белгілері табылмады.</string>
+    <string name="check_legend">Сары — күдікті сөз, қызыл — қауіпті сөз.</string>
+    <string name="check_link_row">Сілтеме: %1$s · %2$d%%</string>
+    <string name="check_report">102-ге арыз</string>
+
+    <!-- link -->
+    <string name="link_title">Сілтеме тексеру</string>
+    <string name="link_bg_on">Фонда тексеріледі: хабарламалар, QR, ашылатын сілтемелер</string>
+    <string name="link_hint">Сілтемені қойыңыз</string>
+    <string name="link_open">Браузерде ашу</string>
+    <string name="link_none">Сілтеме табылмады</string>
+    <string name="link_caught">Фонда ұсталғандар</string>
+    <string name="link_caught_empty">Әзірге қауіпті сілтеме ұсталған жоқ</string>
+    <string name="link_gate_setup">Сілтемелерді Qalqan арқылы ашу</string>
+    <string name="link_gate_setup_desc">Сілтемені басқанда «Qalqan арқылы ашу» → «Әрқашан» таңдаңыз. Қауіпсіз сілтеме бірден браузерде ашылады.</string>
+    <string name="f_link_official">Ресми тізімде бар: %1$s</string>
+    <string name="f_link_popular">Белгілі сайт: %1$s</string>
+    <string name="f_link_rare">Сирек домен: ресми тізімде жоқ</string>
+    <string name="f_link_brand_lookalike">Ресми «%1$s» атына ұқсатылған</string>
+    <string name="f_link_typo">%1$s сайтына бір әріппен ұқсайды</string>
+    <string name="f_link_risky_tld">Арзан аймақ .%1$s: алаяқтар жиі алады</string>
+    <string name="f_link_homoglyph">Латын мен кирилл әріптері араласқан</string>
+    <string name="f_link_punycode">Жасырын әріптер (punycode)</string>
+    <string name="f_link_shortener">Қысқартылған сілтеме: нақты мекенжай жасырын</string>
+    <string name="f_link_ip">Домен орнына IP-мекенжай</string>
+    <string name="f_link_http">Шифрлаусыз байланыс (http)</string>
+    <string name="f_link_many_hyphens">Сызықша мен сан көп</string>
+    <string name="f_link_deep_subdomain">Тым көп ішкі домен</string>
+
+    <!-- phone findings -->
+    <string name="f_phone_hidden">Нөмір жасырылған</string>
+    <string name="f_phone_user_blocked">Сіз бұғаттаған нөмір</string>
+    <string name="f_phone_reported">Алаяқ деп тіркелген нөмір</string>
+    <string name="f_phone_service">Қызметтік қысқа нөмір</string>
+    <string name="f_phone_kz">Қазақстан нөмірі</string>
+    <string name="f_phone_toll_free">Тегін желі</string>
+    <string name="f_phone_ru">Ресей нөмірі: қазақстандық банктер мұндай нөмірден хабарласпайды</string>
+    <string name="f_phone_unusual">Әдеттен тыс нөмір</string>
+    <string name="f_phone_foreign">Шетел нөмірі (%1$s): банк пен полиция шетелден хабарласпайды</string>
+
+    <!-- link gate -->
+    <string name="gate_safe">Тексерілді: қауіпсіз</string>
+    <string name="gate_title_danger">Бұл сілтемені ашпаңыз</string>
+    <string name="gate_title_suspicious">Сілтеме күдікті</string>
+    <string name="gate_open_anyway">Бәрібір ашу</string>
+    <string name="gate_close">Жабу</string>
+    <string name="gate_no_browser">Браузер табылмады</string>
+
+    <!-- alert -->
+    <string name="alert_stop">Тоқтаңыз!</string>
+    <string name="alert_is_fraud">Бұл — алаяқтық</string>
+    <string name="alert_is_dangerous">Бұл қауіпті болуы мүмкін</string>
+    <string name="alert_call_title">Күдікті қоңырау</string>
+    <string name="alert_excerpt">Хабарламадан үзінді</string>
+    <string name="alert_block">Бұғаттау</string>
+    <string name="alert_tell_family">Туысқа хабар</string>
+    <string name="alert_report">102-ге арыз жобасы</string>
+    <string name="alert_false">Бұл қате болса, белгілеңіз</string>
+    <string name="alert_close">Жабу</string>
+    <string name="alert_call_advice">Банк, полиция не мемлекеттік орган SMS-кодты, карта деректерін не ақша аударуды ешқашан сұрамайды. Күдіктенсеңіз, қоңырауды аяқтап, ресми нөмірге өзіңіз хабарласыңыз.</string>
+    <string name="alert_msg_advice">Банк кодты ешқашан сұрамайды. Сілтемені ашпаңыз, жауап бермеңіз. Банкке картаның артындағы нөмір арқылы өзіңіз хабарласыңыз.</string>
+    <string name="alert_blocked">Бұғатталды</string>
+    <string name="alert_marked_false">Белгіленді. Рақмет!</string>
+    <string name="family_msg_template">Qalqan ескертуі: маған алаяқ хабарласты (%1$s). Ештеңе аударған жоқпын. Маған қоңырау шалшы.</string>
+    <string name="family_none">Алдымен «Отбасы» бөліміне туыс қосыңыз</string>
+
+    <!-- notifications -->
+    <string name="notif_channel_alerts">Алаяқтық ескертулері</string>
+    <string name="notif_channel_alerts_desc">Алаяқтық не қауіпті хабарлама анықталғанда</string>
+    <string name="notif_channel_quiet">Күдікті хабарламалар</string>
+    <string name="notif_channel_quiet_desc">Үнсіз ескерту: асықпай тексеріңіз</string>
+    <string name="notif_title_fraud">Тоқтаңыз! Алаяқтық · %1$d%%</string>
+    <string name="notif_title_dangerous">Қауіпті хабарлама · %1$d%%</string>
+    <string name="notif_title_suspicious">Күдікті хабарлама · %1$d%%</string>
+    <string name="notif_title_call">Күдікті қоңырау: %1$s</string>
+    <string name="notif_open">Неге?</string>
+
+    <!-- family -->
+    <string name="family_title">Отбасылық қорғау</string>
+    <string name="family_sub">Алаяқ хабарласқанда бір батырмамен жақыныңызға хабар бересіз.</string>
+    <string name="family_add">Туысты қосу</string>
+    <string name="family_name">Аты</string>
+    <string name="family_phone">Телефон нөмірі</string>
+    <string name="family_save">Сақтау</string>
+    <string name="family_cancel">Болдырмау</string>
+    <string name="family_remove">Өшіру</string>
+    <string name="family_empty">Әзірге ешкім қосылмаған</string>
+    <string name="family_test">Сынақ хабар</string>
+    <string name="family_note">Хабар сіздің SMS қосымшаңыз арқылы жіберіледі. Qalqan серверге ештеңе жібермейді.</string>
+
+    <!-- settings -->
+    <string name="settings_title">Баптаулар</string>
+    <string name="privacy_banner_title">Талдау құрылғыда жүреді</string>
+    <string name="privacy_banner_sub">Сөйлесу мен хабарлама біздің серверге кетпейді.</string>
+    <string name="set_messages">Хабарламаларды тексеру</string>
+    <string name="set_messages_desc">SMS, WhatsApp, Telegram хабарландырулары</string>
+    <string name="set_calls">Қоңырау нөмірін тексеру</string>
+    <string name="set_calls_desc">Қоңырау шалынбай тұрып. Qalqan сөйлесуді тыңдамайды.</string>
+    <string name="set_autoblock">Тіркелген алаяқ нөмірді бұғаттау</string>
+    <string name="set_autoblock_desc">Мұндай қоңырау шырылдамайды</string>
+    <string name="set_links">Сілтемелерді тексеру</string>
+    <string name="set_links_desc">Хабарламадағы және ашылатын сілтемелер</string>
+    <string name="set_permissions">Рұқсаттар</string>
+    <string name="set_language">Тіл</string>
+    <string name="lang_kk" translatable="false">Қазақша</string>
+    <string name="lang_ru" translatable="false">Русский</string>
+    <string name="set_rules">Ереже нұсқасы: %1$d</string>
+    <string name="set_legal">Ескертулер ҚК 190 және 232-1-баптарына сүйенеді. Qalqan қоңырауды тыңдамайды: тек нөмір тексеріледі.</string>
+    <string name="set_about">Qalqan %1$s · Негізін қалаушы: Маханбеталиев Марат Алишерұлы</string>
+    <string name="set_licenses">Montserrat қарпі: SIL Open Font License 1.1</string>
+    <string name="set_clear_history">Тарихты тазалау</string>
+    <string name="set_blocked">Бұғатталған нөмірлер: %1$d</string>
+
+    <!-- onboarding and permissions -->
+    <string name="onb_title">Qalqan-ға қош келдіңіз</string>
+    <string name="onb_privacy_title">Бәрі телефоныңызда</string>
+    <string name="onb_privacy_body">Хабарлама мен сілтеме осы телефонда тексеріледі. Сөйлесу мен хабарлама біздің серверге кетпейді. Qalqan қоңырауды тыңдамайды.</string>
+    <string name="perm_title">Қорғауды қосу</string>
+    <string name="perm_sub">Әр рұқсат не үшін керек екенін жаздық. Кез келгенін кейін өшіруге болады.</string>
+    <string name="perm_notif_access">Хабарламаларды тексеру</string>
+    <string name="perm_notif_access_desc">SMS пен мессенджер хабарландыруларын телефонда тексеру үшін</string>
+    <string name="perm_post">Ескерту көрсету</string>
+    <string name="perm_post_desc">Қауіп болғанда бірден хабарлау үшін</string>
+    <string name="perm_calls">Қоңырау нөмірін тексеру</string>
+    <string name="perm_calls_desc">Телефон шырылдамай тұрып нөмірді тексеру үшін</string>
+    <string name="perm_sms">SMS-ті тікелей оқу</string>
+    <string name="perm_sms_desc">SMS келген сәтте тексеру үшін</string>
+    <string name="perm_links">Сілтемелерді Qalqan арқылы ашу</string>
+    <string name="perm_links_desc">Сілтемені басқанда «Qalqan арқылы ашу» → «Әрқашан» таңдаңыз</string>
+    <string name="perm_fullscreen">Құлыптаулы экранда ескерту</string>
+    <string name="perm_fullscreen_desc">Алаяқ қоңырау шалғанда экран бірден қызыл болады</string>
+    <string name="perm_grant">Қосу</string>
+    <string name="perm_granted">Қосулы</string>
+    <string name="perm_unsupported">Бұл телефонда жоқ</string>
+    <string name="onb_next">Келесі</string>
+    <string name="onb_start">Бастау</string>
+    <string name="onb_later">Кейін</string>
+    <string name="notif_access_title">Хабарламаларды тексеруге рұқсат</string>
+    <string name="notif_access_body">Ашылған тізімнен «Qalqan» табыңыз да, қосыңыз. Хабарламалар телефоннан шықпайды.</string>
+
+    <!-- report -->
+    <string name="report_title">102-ге арыз жобасы</string>
+    <string name="report_sub">Qalqan деректерді өзі толтырды. Тексеріп, өз атыңыздан жіберіңіз.</string>
+    <string name="report_to">Кімге</string>
+    <string name="report_to_value">ІІМ Киберқылмысқа қарсы іс-қимыл басқармасы</string>
+    <string name="report_region">Өңір</string>
+    <string name="report_lost">Ақша кетті ме?</string>
+    <string name="report_amount">Сомасы, тг</string>
+    <string name="report_preview">Арыз мәтіні</string>
+    <string name="report_send_qamqor">qamqor.gov.kz арқылы жіберу</string>
+    <string name="report_call_102">102</string>
+    <string name="report_copy">Көшіру</string>
+    <string name="report_share">Бөлісу</string>
+    <string name="report_copied">Мәтін көшірілді</string>
+    <string name="report_qamqor_hint">Мәтін көшірілді. eGov арқылы кіріп, «Подать заявление в полицию» бөліміне қойыңыз.</string>
+    <string name="report_bank_first">Ақша кетсе, алдымен банкке хабарласып картаны бұғаттаңыз, сосын 102-ге қоңырау шалыңыз.</string>
+    <string name="report_lang_ru">Арызды орысша жазу</string>
+    <string-array name="regions">
+        <item>Алматы қ.</item>
+        <item>Астана қ.</item>
+        <item>Шымкент қ.</item>
+        <item>Абай облысы</item>
+        <item>Ақмола облысы</item>
+        <item>Ақтөбе облысы</item>
+        <item>Алматы облысы</item>
+        <item>Атырау облысы</item>
+        <item>Батыс Қазақстан облысы</item>
+        <item>Жамбыл облысы</item>
+        <item>Жетісу облысы</item>
+        <item>Қарағанды облысы</item>
+        <item>Қостанай облысы</item>
+        <item>Қызылорда облысы</item>
+        <item>Маңғыстау облысы</item>
+        <item>Павлодар облысы</item>
+        <item>Солтүстік Қазақстан облысы</item>
+        <item>Түркістан облысы</item>
+        <item>Ұлытау облысы</item>
+        <item>Шығыс Қазақстан облысы</item>
+    </string-array>
+
+    <!-- types screen -->
+    <string name="types_title">Алаяқтық түрлері</string>
+    <string name="types_banner">түрді қазір таниды. Бәрі телефонда, интернетсіз де жұмыс істейді.</string>
+    <string name="types_active">Қосулы</string>
+    <string name="types_next">Келесі нұсқада</string>
+
+    <!-- qr -->
+    <string name="qr_title">QR сканерлеу</string>
+    <string name="qr_hint">QR-кодты рамкаға түсіріңіз</string>
+    <string name="qr_no_camera">QR тексеру үшін камераға рұқсат керек</string>
+    <string name="qr_grant">Рұқсат беру</string>
+    <string name="qr_not_link">QR ішінде сілтеме жоқ</string>
+    <!-- Android 13+: sideloaded APKs get notification access only after "Allow restricted settings". -->
+    <string name="restricted_hint">Қосқыш сұр болып, басылмаса: «Қосымша туралы» бетін ашыңыз, жоғарғы бұрыштағы ⋮ белгісін басып, «Шектелген баптауларға рұқсат беру» таңдаңыз. Содан кейін осында оралып, қайта қосыңыз.</string>
+    <string name="open_app_info">«Қосымша туралы» ашу</string>
+    <string name="battery_title">Фонда тоқтап қалмауы үшін</string>
+    <string name="battery_body">Xiaomi, Huawei, Oppo, Vivo, Samsung телефондары фондағы қосымшаларды тоқтатуы мүмкін. «Қосымша туралы» бетінде батареяны «Шектеусіз» етіп, «Автоіске қосуды» қосыңыз.</string>
+    <string name="privacy_title">Құпиялық саясаты</string>
+    <string name="privacy_full">Qalqan хабарламаларды, сілтемелерді және қоңырау шалушының нөмірін сіздің телефоныңыздың өзінде тексереді. Біз бұл деректерді жинамаймыз, сақтамаймыз және ешкімге бермейміз.\n\n• Хабарландырулар (SMS, WhatsApp, Telegram т.б.) тек алаяқтық белгілерін іздеу үшін оқылады. Қауіпсіз хабарлама еш жерде сақталмайды.\n• Қоңырау шалушының нөмірі қоңырау шырылдамай тұрып тексеріледі. Qalqan сөйлесуді тыңдамайды және жазбайды.\n• Ашылатын сілтемелер мен QR-кодтардың тек домені тексеріледі.\n• Ескертулер тарихы (қауіпті хабарламадан қысқа үзінді) мен отбасы тізімі тек телефонда сақталады, сақтық көшірмеге кірмейді.\n• Интернет тек алаяқтық ережелерінің жаңа файлын жүктеу үшін қолданылады. Сіз туралы ештеңе жіберілмейді.\n• Камера тек QR сканерлеу кезінде қосылады. Сурет сақталмайды.\n\nКез келген рұқсатты Android баптауларынан өшіре аласыз. Қосымшаны жойсаңыз, барлық дерек бірге өшеді.</string>
+</resources>

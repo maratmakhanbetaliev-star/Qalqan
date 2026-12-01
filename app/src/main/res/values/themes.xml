@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Qalqan" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/mist</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.Qalqan.Alert" parent="Theme.Qalqan">
+        <item name="android:windowBackground">@color/fraud_red</item>
+        <item name="android:statusBarColor">@color/fraud_red</item>
+        <item name="android:navigationBarColor">@color/fraud_red</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.Qalqan.Translucent" parent="Theme.Qalqan">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Qalqan brandbook, page 13 -->
+    <color name="sky">#FF22B8D6</color>
+    <color name="steppe_night">#FF05272F</color>
+    <color name="sun">#FFFFC21A</color>
+    <color name="mist">#FFEAF6F9</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fraud_red">#FFDF3427</color>
+</resources>

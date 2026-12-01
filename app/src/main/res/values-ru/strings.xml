@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="slogan">Защищаем, пока деньги не ушли</string>
+    <string name="link_gate_label">Открыть через Qalqan</string>
+    <string name="share_check_label">Проверить в Qalqan</string>
+    <string name="back">Назад</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_check">Проверка</string>
+    <string name="nav_family">Семья</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="level_safe">Безопасно</string>
+    <string name="level_suspicious">Подозрительно</string>
+    <string name="level_dangerous">Опасно</string>
+    <string name="level_fraud">Мошенничество</string>
+
+    <string name="type_phone">Телефонное мошенничество</string>
+    <string name="type_sms">SMS-фишинг</string>
+    <string name="type_web">Интернет-фишинг</string>
+    <string name="type_messenger">WhatsApp / Telegram</string>
+    <string name="type_card">Банковская карта</string>
+    <string name="type_fake_account">Фейковый аккаунт</string>
+    <string name="type_job">Мошенничество с работой</string>
+    <string name="type_investment">Инвестиционное мошенничество</string>
+    <string name="type_crypto">Криптовалютное мошенничество</string>
+    <string name="type_giveaway">Розыгрыш / Giveaway</string>
+    <string name="type_qr">Мошенничество с QR-кодом</string>
+    <string name="type_delivery">От имени службы доставки</string>
+    <string name="type_gov">От имени госоргана</string>
+    <string name="type_phone_desc">Номер проверяется до звонка</string>
+    <string name="type_sms_desc">Текст и ссылка в SMS</string>
+    <string name="type_web_desc">Домен открываемой ссылки</string>
+    <string name="type_messenger_desc">Просьба кода или денег</string>
+    <string name="type_card_desc">Запрос CVV, номера карты, SMS-кода</string>
+    <string name="type_fake_account_desc">Срочная просьба денег от имени родственника</string>
+    <string name="type_job_desc">Предоплата, «лёгкий заработок»</string>
+    <string name="type_investment_desc">Обещание гарантированной высокой прибыли</string>
+    <string name="type_crypto_desc">Неизвестная биржа, перевод USDT</string>
+    <string name="type_giveaway_desc">«Вы выиграли», требуют комиссию</string>
+    <string name="type_qr_desc">Ссылка внутри QR-кода</string>
+    <string name="type_delivery_desc">Ссылка и оплата от имени курьера</string>
+    <string name="type_gov_desc">Угрозы от имени полиции, КНБ, налоговой</string>
+    <string-array name="next_types">
+        <item>Интернет-магазин</item>
+        <item>Романтическое</item>
+        <item>Недвижимость</item>
+        <item>Документы</item>
+        <item>Техподдержка</item>
+        <item>Личные данные</item>
+        <item>Deepfake</item>
+        <item>Email</item>
+        <item>Кредит</item>
+    </string-array>
+
+    <string name="ch_sms">SMS</string>
+    <string name="ch_messenger">Мессенджер</string>
+    <string name="ch_call">Звонок</string>
+    <string name="ch_browser">Ссылка</string>
+    <string name="ch_qr">QR</string>
+    <string name="ch_manual">Вручную</string>
+
+    <string name="home_protected">Защита включена</string>
+    <string name="home_partial">Защита неполная</string>
+    <string name="home_fix">Настроить</string>
+    <string name="home_today">Сегодня проверено сообщений: %1$d</string>
+    <string name="status_on">Включено</string>
+    <string name="status_off">Выключено</string>
+    <string name="home_recent">Последние предупреждения</string>
+    <string name="home_empty">Пока угроз нет. Qalqan следит в фоне.</string>
+    <string name="action_check_text">Текст</string>
+    <string name="action_scan_qr">QR</string>
+    <string name="action_check_link">Ссылка</string>
+
+    <string name="check_title">Проверка сообщения</string>
+    <string name="check_types_link">Распознаёт 13 видов мошенничества</string>
+    <string name="check_hint">Вставьте сюда подозрительное SMS или письмо</string>
+    <string name="check_paste">Вставить</string>
+    <string name="check_clear">Очистить</string>
+    <string name="check_type">Вид: %1$s</string>
+    <string name="check_type_none">не определён</string>
+    <string name="advice_fraud">Не отвечайте, никому не называйте код, не открывайте ссылку.</string>
+    <string name="advice_dangerous">Не открывайте ссылку. Проверьте отправителя по официальному номеру.</string>
+    <string name="advice_suspicious">Не спешите. Проверьте ссылку и номер.</string>
+    <string name="advice_safe">Признаков угрозы не найдено.</string>
+    <string name="check_legend">Жёлтым — подозрительные слова, красным — опасные.</string>
+    <string name="check_link_row">Ссылка: %1$s · %2$d%%</string>
+    <string name="check_report">Заявление в 102</string>
+
+    <string name="link_title">Проверка ссылки</string>
+    <string name="link_bg_on">Проверяется в фоне: сообщения, QR, открываемые ссылки</string>
+    <string name="link_hint">Вставьте ссылку</string>
+    <string name="link_open">Открыть в браузере</string>
+    <string name="link_none">Ссылка не найдена</string>
+    <string name="link_caught">Пойманы в фоне</string>
+    <string name="link_caught_empty">Опасных ссылок пока не было</string>
+    <string name="link_gate_setup">Открывать ссылки через Qalqan</string>
+    <string name="link_gate_setup_desc">При нажатии на ссылку выберите «Открыть через Qalqan» → «Всегда». Безопасная ссылка сразу откроется в браузере.</string>
+    <string name="f_link_official">Есть в официальном списке: %1$s</string>
+    <string name="f_link_popular">Известный сайт: %1$s</string>
+    <string name="f_link_rare">Редкий домен: нет в официальном списке</string>
+    <string name="f_link_brand_lookalike">Подделка под «%1$s»</string>
+    <string name="f_link_typo">Отличается от %1$s одной буквой</string>
+    <string name="f_link_risky_tld">Дешёвая зона .%1$s: её часто берут мошенники</string>
+    <string name="f_link_homoglyph">Смешаны латинские и кириллические буквы</string>
+    <string name="f_link_punycode">Скрытые символы (punycode)</string>
+    <string name="f_link_shortener">Сокращённая ссылка: настоящий адрес скрыт</string>
+    <string name="f_link_ip">IP-адрес вместо домена</string>
+    <string name="f_link_http">Соединение без шифрования (http)</string>
+    <string name="f_link_many_hyphens">Много дефисов и цифр</string>
+    <string name="f_link_deep_subdomain">Слишком много поддоменов</string>
+
+    <string name="f_phone_hidden">Номер скрыт</string>
+    <string name="f_phone_user_blocked">Номер заблокирован вами</string>
+    <string name="f_phone_reported">Номер отмечен как мошеннический</string>
+    <string name="f_phone_service">Короткий сервисный номер</string>
+    <string name="f_phone_kz">Номер Казахстана</string>
+    <string name="f_phone_toll_free">Бесплатная линия</string>
+    <string name="f_phone_ru">Российский номер: казахстанские банки с таких не звонят</string>
+    <string name="f_phone_unusual">Необычный номер</string>
+    <string name="f_phone_foreign">Иностранный номер (%1$s): банк и полиция из-за рубежа не звонят</string>
+
+    <string name="gate_safe">Проверено: безопасно</string>
+    <string name="gate_title_danger">Не открывайте эту ссылку</string>
+    <string name="gate_title_suspicious">Ссылка подозрительная</string>
+    <string name="gate_open_anyway">Всё равно открыть</string>
+    <string name="gate_close">Закрыть</string>
+    <string name="gate_no_browser">Браузер не найден</string>
+
+    <string name="alert_stop">Стоп!</string>
+    <string name="alert_is_fraud">Это мошенничество</string>
+    <string name="alert_is_dangerous">Это может быть опасно</string>
+    <string name="alert_call_title">Подозрительный звонок</string>
+    <string name="alert_excerpt">Фрагмент сообщения</string>
+    <string name="alert_block">Заблокировать</string>
+    <string name="alert_tell_family">Сообщить родным</string>
+    <string name="alert_report">Черновик заявления в 102</string>
+    <string name="alert_false">Если это ошибка, отметьте</string>
+    <string name="alert_close">Закрыть</string>
+    <string name="alert_call_advice">Банк, полиция и госорганы никогда не просят SMS-код, данные карты или перевод денег. Если сомневаетесь, положите трубку и сами позвоните по официальному номеру.</string>
+    <string name="alert_msg_advice">Банк никогда не просит код. Не открывайте ссылку и не отвечайте. Сами позвоните в банк по номеру на обороте карты.</string>
+    <string name="alert_blocked">Заблокировано</string>
+    <string name="alert_marked_false">Отмечено. Спасибо!</string>
+    <string name="family_msg_template">Предупреждение Qalqan: мне звонили мошенники (%1$s). Я ничего не переводил(а). Перезвони мне.</string>
+    <string name="family_none">Сначала добавьте родственника в разделе «Семья»</string>
+
+    <string name="notif_channel_alerts">Предупреждения о мошенничестве</string>
+    <string name="notif_channel_alerts_desc">Когда найдено мошенническое или опасное сообщение</string>
+    <string name="notif_channel_quiet">Подозрительные сообщения</string>
+    <string name="notif_channel_quiet_desc">Тихое предупреждение: проверьте без спешки</string>
+    <string name="notif_title_fraud">Стоп! Мошенничество · %1$d%%</string>
+    <string name="notif_title_dangerous">Опасное сообщение · %1$d%%</string>
+    <string name="notif_title_suspicious">Подозрительное сообщение · %1$d%%</string>
+    <string name="notif_title_call">Подозрительный звонок: %1$s</string>
+    <string name="notif_open">Почему?</string>
+
+    <string name="family_title">Семейная защита</string>
+    <string name="family_sub">Если звонят мошенники, одной кнопкой предупредите близких.</string>
+    <string name="family_add">Добавить родственника</string>
+    <string name="family_name">Имя</string>
+    <string name="family_phone">Номер телефона</string>
+    <string name="family_save">Сохранить</string>
+    <string name="family_cancel">Отмена</string>
+    <string name="family_remove">Удалить</string>
+    <string name="family_empty">Пока никого нет</string>
+    <string name="family_test">Тестовое сообщение</string>
+    <string name="family_note">Сообщение отправляется через ваше SMS-приложение. Qalqan ничего не отправляет на сервер.</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="privacy_banner_title">Анализ на устройстве</string>
+    <string name="privacy_banner_sub">Разговоры и сообщения не уходят на наш сервер.</string>
+    <string name="set_messages">Проверять сообщения</string>
+    <string name="set_messages_desc">Уведомления SMS, WhatsApp, Telegram</string>
+    <string name="set_calls">Проверять номер звонящего</string>
+    <string name="set_calls_desc">До звонка. Qalqan не слушает разговор.</string>
+    <string name="set_autoblock">Блокировать известные мошеннические номера</string>
+    <string name="set_autoblock_desc">Такой звонок не зазвонит</string>
+    <string name="set_links">Проверять ссылки</string>
+    <string name="set_links_desc">Ссылки в сообщениях и открываемые ссылки</string>
+    <string name="set_permissions">Разрешения</string>
+    <string name="set_language">Язык</string>
+    <string name="set_rules">Версия правил: %1$d</string>
+    <string name="set_legal">Предупреждения опираются на статьи 190 и 232-1 УК РК. Qalqan не слушает звонки: проверяется только номер.</string>
+    <string name="set_about">Qalqan %1$s · Основатель: Маханбеталиев Марат Алишерұлы</string>
+    <string name="set_licenses">Шрифт Montserrat: SIL Open Font License 1.1</string>
+    <string name="set_clear_history">Очистить историю</string>
+    <string name="set_blocked">Заблокированных номеров: %1$d</string>
+
+    <string name="onb_title">Добро пожаловать в Qalqan</string>
+    <string name="onb_privacy_title">Всё на вашем телефоне</string>
+    <string name="onb_privacy_body">Сообщения и ссылки проверяются на этом телефоне. Разговоры и сообщения не уходят на наш сервер. Qalqan не слушает звонки.</string>
+    <string name="perm_title">Включите защиту</string>
+    <string name="perm_sub">Мы написали, зачем нужно каждое разрешение. Любое можно отключить позже.</string>
+    <string name="perm_notif_access">Проверка сообщений</string>
+    <string name="perm_notif_access_desc">Чтобы проверять уведомления SMS и мессенджеров на телефоне</string>
+    <string name="perm_post">Показ предупреждений</string>
+    <string name="perm_post_desc">Чтобы сразу сообщить об угрозе</string>
+    <string name="perm_calls">Проверка номера звонящего</string>
+    <string name="perm_calls_desc">Чтобы проверить номер до того, как телефон зазвонит</string>
+    <string name="perm_sms">Чтение SMS напрямую</string>
+    <string name="perm_sms_desc">Чтобы проверять SMS в момент получения</string>
+    <string name="perm_links">Открывать ссылки через Qalqan</string>
+    <string name="perm_links_desc">При нажатии на ссылку выберите «Открыть через Qalqan» → «Всегда»</string>
+    <string name="perm_fullscreen">Предупреждение на экране блокировки</string>
+    <string name="perm_fullscreen_desc">При звонке мошенника экран сразу станет красным</string>
+    <string name="perm_grant">Включить</string>
+    <string name="perm_granted">Включено</string>
+    <string name="perm_unsupported">Нет на этом телефоне</string>
+    <string name="onb_next">Далее</string>
+    <string name="onb_start">Начать</string>
+    <string name="onb_later">Позже</string>
+    <string name="notif_access_title">Разрешите проверку сообщений</string>
+    <string name="notif_access_body">Найдите «Qalqan» в открывшемся списке и включите. Сообщения не покидают телефон.</string>
+
+    <string name="report_title">Черновик заявления в 102</string>
+    <string name="report_sub">Qalqan заполнил данные сам. Проверьте и отправьте от своего имени.</string>
+    <string name="report_to">Кому</string>
+    <string name="report_to_value">Управление по противодействию киберпреступности МВД</string>
+    <string name="report_region">Регион</string>
+    <string name="report_lost">Деньги ушли?</string>
+    <string name="report_amount">Сумма, тг</string>
+    <string name="report_preview">Текст заявления</string>
+    <string name="report_send_qamqor">Отправить через qamqor.gov.kz</string>
+    <string name="report_call_102">102</string>
+    <string name="report_copy">Копировать</string>
+    <string name="report_share">Поделиться</string>
+    <string name="report_copied">Текст скопирован</string>
+    <string name="report_qamqor_hint">Текст скопирован. Войдите через eGov и вставьте его в раздел «Подать заявление в полицию».</string>
+    <string name="report_bank_first">Если деньги ушли, сначала позвоните в банк и заблокируйте карту, затем звоните 102.</string>
+    <string name="report_lang_ru">Заявление на русском</string>
+    <string-array name="regions">
+        <item>г. Алматы</item>
+        <item>г. Астана</item>
+        <item>г. Шымкент</item>
+        <item>область Абай</item>
+        <item>Акмолинская область</item>
+        <item>Актюбинская область</item>
+        <item>Алматинская область</item>
+        <item>Атырауская область</item>
+        <item>Западно-Казахстанская область</item>
+        <item>Жамбылская область</item>
+        <item>область Жетісу</item>
+        <item>Карагандинская область</item>
+        <item>Костанайская область</item>
+        <item>Кызылординская область</item>
+        <item>Мангистауская область</item>
+        <item>Павлодарская область</item>
+        <item>Северо-Казахстанская область</item>
+        <item>Туркестанская область</item>
+        <item>область Ұлытау</item>
+        <item>Восточно-Казахстанская область</item>
+    </string-array>
+
+    <string name="types_title">Виды мошенничества</string>
+    <string name="types_banner">видов распознаёт уже сейчас. Всё на телефоне, работает и без интернета.</string>
+    <string name="types_active">Включено</string>
+    <string name="types_next">В следующей версии</string>
+
+    <string name="qr_title">Сканировать QR</string>
+    <string name="qr_hint">Наведите рамку на QR-код</string>
+    <string name="qr_no_camera">Для проверки QR нужен доступ к камере</string>
+    <string name="qr_grant">Разрешить</string>
+    <string name="qr_not_link">В QR нет ссылки</string>
+    <string name="restricted_hint">Если переключатель серый и не нажимается: откройте «О приложении», нажмите ⋮ в верхнем углу и выберите «Разрешить ограниченные настройки». Затем вернитесь сюда и включите снова.</string>
+    <string name="open_app_info">Открыть «О приложении»</string>
+    <string name="battery_title">Чтобы защита не останавливалась</string>
+    <string name="battery_body">Телефоны Xiaomi, Huawei, Oppo, Vivo, Samsung могут останавливать приложения в фоне. В разделе «О приложении» выберите для батареи «Без ограничений» и включите «Автозапуск».</string>
+    <string name="privacy_title">Политика конфиденциальности</string>
+    <string name="privacy_full">Qalqan проверяет сообщения, ссылки и номер звонящего на вашем телефоне. Мы не собираем, не храним и никому не передаём эти данные.\n\n• Уведомления (SMS, WhatsApp, Telegram и др.) читаются только для поиска признаков мошенничества. Безопасные сообщения нигде не сохраняются.\n• Номер звонящего проверяется до того, как телефон зазвонит. Qalqan не слушает и не записывает разговоры.\n• У ссылок и QR-кодов проверяется только домен.\n• История предупреждений (короткий фрагмент опасного сообщения) и список родственников хранятся только на телефоне и не попадают в резервные копии.\n• Интернет используется только для загрузки нового файла правил. Данные о вас не передаются.\n• Камера включается только для сканирования QR. Снимки не сохраняются.\n\nЛюбое разрешение можно отключить в настройках Android. При удалении приложения все данные удаляются.</string>
+</resources>
