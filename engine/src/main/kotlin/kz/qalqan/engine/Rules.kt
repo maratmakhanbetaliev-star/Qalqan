@@ -27,10 +27,12 @@ data class Rules(
     val keywords: List<Keyword>,
     /** Numbers reported as fraud (E.164, digits only with leading +). */
     val blockedNumbers: Set<String> = emptySet(),
+    /** Phrase rules, see [Pattern]. */
+    val patterns: List<Pattern> = DefaultPatterns.ALL,
 ) {
     companion object {
         val DEFAULT = Rules(
-            version = 2,
+            version = 3,
             official = setOf(
                 // state
                 "gov.kz", "egov.kz", "elicense.kz", "qamqor.gov.kz", "kgd.gov.kz", "police.kz", "nationalbank.kz",

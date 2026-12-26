@@ -33,6 +33,13 @@
     <string name="type_qr">QR-код алаяқтығы</string>
     <string name="type_delivery">Жеткізу қызметі атынан</string>
     <string name="type_gov">Мемлекеттік орган атынан</string>
+    <string name="type_dropper">Дропер</string>
+    <string name="type_loan">Кредит, займ</string>
+    <string name="type_pyramid">Қаржы пирамидасы</string>
+    <string name="type_sim_swap">SIM-картаны иемдену</string>
+    <string name="type_identity">Жеке дерек ұрлау</string>
+    <string name="type_blackmail">Бопсалау</string>
+    <string name="type_drug_job">Есірткі жұмысы</string>
     <string name="type_phone_desc">Нөмір қоңырау шалынбай тұрып тексеріледі</string>
     <string name="type_sms_desc">SMS мәтіні мен сілтемесі</string>
     <string name="type_web_desc">Ашылатын сілтеменің домені</string>
@@ -46,16 +53,21 @@
     <string name="type_qr_desc">QR ішіндегі сілтеме</string>
     <string name="type_delivery_desc">Курьер атынан сілтеме мен төлем</string>
     <string name="type_gov_desc">Полиция, ҰҚК, салық атынан қорқыту</string>
+    <string name="type_dropper_desc">Картаңызды не шотыңызды беруді сұрау</string>
+    <string name="type_loan_desc">«Кредитті жабу» үшін ақша аудартқызу</string>
+    <string name="type_pyramid_desc">Кепілді пайыз, «дос шақыр»</string>
+    <string name="type_sim_swap_desc">Оператор атынан код сұрау</string>
+    <string name="type_identity_desc">Куәлік, ЖСН, ЭЦҚ сұрау</string>
+    <string name="type_blackmail_desc">Сурет не видео таратамын деп қорқыту</string>
+    <string name="type_drug_job_desc">«Жасырын курьер» ұсынысы</string>
     <string-array name="next_types">
         <item>Интернет-дүкен</item>
         <item>Романтикалық</item>
         <item>Жылжымайтын мүлік</item>
         <item>Құжат</item>
         <item>Техқолдау</item>
-        <item>Жеке деректер</item>
         <item>Deepfake</item>
         <item>Email</item>
-        <item>Кредит</item>
     </string-array>
 
     <!-- channels -->
@@ -81,7 +93,7 @@
 
     <!-- check -->
     <string name="check_title">Хабарламаны тексеру</string>
-    <string name="check_types_link">13 алаяқтық түрін таниды</string>
+    <string name="check_types_link">20 алаяқтық түрін таниды</string>
     <string name="check_hint">Күдікті SMS не хатты осында қойыңыз</string>
     <string name="check_paste">Қою</string>
     <string name="check_clear">Тазалау</string>
@@ -91,6 +103,13 @@
     <string name="advice_dangerous">Сілтемені ашпаңыз. Жіберушіні ресми нөмір арқылы тексеріңіз.</string>
     <string name="advice_suspicious">Асықпаңыз. Сілтеме мен нөмірді тексеріп алыңыз.</string>
     <string name="advice_safe">Қауіп белгілері табылмады.</string>
+    <string name="advice_dropper">Картаңызды да, шотыңызды да басқаға бермеңіз. Ол арқылы ұрланған ақша өтсе, өзіңіз жауап бересіз.</string>
+    <string name="advice_loan">Кредит алу не жабу үшін алдын ала ақша аудармаңыз. Банкке картадағы нөмірмен өзіңіз хабарласыңыз.</string>
+    <string name="advice_pyramid">Кепілдік берілген жоғары табыс пен «дос шақыр» — пирамида белгісі. Ақша салмаңыз.</string>
+    <string name="advice_sim_swap">SIM не eSIM кодын, SMS сандарын айтпаңыз: алаяқ нөміріңізді иемденіп, банкіңізге кіреді.</string>
+    <string name="advice_identity">Куәлік суретін, ЖСН, ЭЦҚ не eGov құпиясөзін чатқа жібермеңіз. Атыңызға кредит алуы мүмкін.</string>
+    <string name="advice_blackmail">Ақша аудармаңыз, тағы сұрайды. Хатты өшірмей, скриншот жасап, 102-ге хабарлаңыз. Кінә сізде емес.</string>
+    <string name="advice_drug_job">Бұл жұмыс емес, ауыр қылмысқа тартудың белгісі. Жауап бермеңіз, 102-ге хабарлаңыз.</string>
     <string name="check_legend">Сары — күдікті сөз, қызыл — қауіпті сөз.</string>
     <string name="check_link_row">Сілтеме: %1$s · %2$d%%</string>
     <string name="check_report">102-ге арыз</string>

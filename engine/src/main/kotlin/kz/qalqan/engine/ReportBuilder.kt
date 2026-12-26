@@ -30,6 +30,13 @@ object ReportBuilder {
         FraudType.QR to "QR-код арқылы фишинг",
         FraudType.DELIVERY to "жеткізу қызметі атынан алаяқтық",
         FraudType.GOV_IMPERSONATION to "мемлекеттік орган атынан алаяқтық",
+        FraudType.DROPPER to "дропперлікке тарту (карта не шотты беруді сұрау)",
+        FraudType.LOAN to "кредит немесе займ алаяқтығы",
+        FraudType.PYRAMID to "қаржы пирамидасы белгілері",
+        FraudType.SIM_SWAP to "SIM-картаны иемдену әрекеті",
+        FraudType.IDENTITY to "жеке деректерді ұрлау әрекеті",
+        FraudType.BLACKMAIL to "қорқытып алу (бопсалау)",
+        FraudType.DRUG_JOB to "есірткі таратуға тарту белгілері",
     )
 
     private val typeRu = mapOf(
@@ -46,6 +53,13 @@ object ReportBuilder {
         FraudType.QR to "фишинг через QR-код",
         FraudType.DELIVERY to "мошенничество от имени службы доставки",
         FraudType.GOV_IMPERSONATION to "мошенничество от имени госоргана",
+        FraudType.DROPPER to "вовлечение в дропперство (просьба отдать карту или счёт)",
+        FraudType.LOAN to "кредитное мошенничество",
+        FraudType.PYRAMID to "признаки финансовой пирамиды",
+        FraudType.SIM_SWAP to "попытка завладеть SIM-картой",
+        FraudType.IDENTITY to "попытка завладеть личными данными",
+        FraudType.BLACKMAIL to "вымогательство (шантаж)",
+        FraudType.DRUG_JOB to "признаки вовлечения в сбыт наркотиков",
     )
 
     private fun channelKk(c: Channel) = when (c) {

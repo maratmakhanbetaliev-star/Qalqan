@@ -14,7 +14,7 @@ enum class Level(val min: Int) {
     }
 }
 
-/** The 13 fraud types Qalqan recognises on the device in version 1. */
+/** The fraud types Qalqan recognises on the device. Names are stored in history: never rename one. */
 enum class FraudType {
     PHONE,
     SMS_PHISHING,
@@ -29,6 +29,13 @@ enum class FraudType {
     QR,
     DELIVERY,
     GOV_IMPERSONATION,
+    DROPPER,
+    LOAN,
+    PYRAMID,
+    SIM_SWAP,
+    IDENTITY,
+    BLACKMAIL,
+    DRUG_JOB,
 }
 
 /** Where the text came from. Used to pick the fraud type when signals are generic. */

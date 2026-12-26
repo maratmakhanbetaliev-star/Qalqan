@@ -13,6 +13,7 @@ import kz.qalqan.app.QalqanApp
 import kz.qalqan.engine.Analyzer
 import kz.qalqan.engine.FraudType
 import kz.qalqan.engine.Keyword
+import kz.qalqan.engine.Pattern
 import kz.qalqan.engine.PhoneAnalyzer
 import kz.qalqan.engine.Rules
 import kotlinx.coroutines.Dispatchers
@@ -66,24 +67,33 @@ class RulesRepository(private val context: Context) {
     companion object {
         /**
          * rules.json: {"version":2,"official":[..],"popular":[..],"brands":[..],"shorteners":[..],
-         * "riskyTlds":[..],"blockedNumbers":["+7..."],"keywords":[{"stem":"..","weight":20,"types":["CARD"]}]}
+         * "riskyTlds":[..],"blockedNumbers":["+7..."],"keywords":[{"stem":"..","weight":20,"types":["CARD"]}],
+         * "patterns":[{"regex":"..","weight":35,"types":["DROPPER"]}]}
          * Any list left out keeps the built-in one.
          */
         fun parse(s: String, base: Rules): Rules {
             val o = JSONObject(s)
             fun set(key: String, def: Set<String>): Set<String> =
                 o.optJSONArray(key)?.let { a -> (0 until a.length()).map { a.getString(it).lowercase().trim() }.toSet() } ?: def
+            fun types(k: JSONObject): Set<FraudType> {
+                val t = k.optJSONArray("types") ?: JSONArray()
+                return (0 until t.length()).mapNotNull { runCatching { FraudType.valueOf(t.getString(it)) }.getOrNull() }.toSet()
+            }
             val keywords = o.optJSONArray("keywords")?.let { a ->
                 (0 until a.length()).map { i ->
                     val k = a.getJSONObject(i)
-                    val types = k.optJSONArray("types") ?: JSONArray()
-                    Keyword(
-                        k.getString("stem").lowercase(),
-                        k.getInt("weight").coerceIn(-50, 60),
-                        (0 until types.length()).mapNotNull { runCatching { FraudType.valueOf(types.getString(it)) }.getOrNull() }.toSet(),
-                    )
+                    Keyword(k.getString("stem").lowercase(), k.getInt("weight").coerceIn(-50, 60), types(k))
                 }
             } ?: base.keywords
+            // A pattern that does not compile is dropped, so one typo cannot switch the protection off.
+            val patterns = o.optJSONArray("patterns")?.let { a ->
+                (0 until a.length()).mapNotNull { i ->
+                    val k = a.getJSONObject(i)
+                    val regex = k.getString("regex")
+                    if (runCatching { Regex(regex) }.isFailure) null
+                    else Pattern(regex, k.getInt("weight").coerceIn(-70, 60), types(k))
+                }
+            } ?: base.patterns
             return Rules(
                 version = o.getInt("version"),
                 official = set("official", base.official),
@@ -92,6 +102,7 @@ class RulesRepository(private val context: Context) {
                 shorteners = set("shorteners", base.shorteners),
                 riskyTlds = set("riskyTlds", base.riskyTlds),
                 keywords = keywords,
+                patterns = patterns,
                 // Numbers may be written as "8 700 ...", "+7 (700) ...": store them the way calls are compared.
                 blockedNumbers = o.optJSONArray("blockedNumbers")?.let { a ->
                     val p = PhoneAnalyzer()

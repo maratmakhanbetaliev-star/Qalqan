@@ -50,6 +50,7 @@ import kz.qalqan.app.MainActivity
 import kz.qalqan.app.R
 import kz.qalqan.app.data.Event
 import kz.qalqan.app.graph
+import kz.qalqan.app.ui.adviceForType
 import kz.qalqan.app.ui.channelLabel
 import kz.qalqan.app.ui.components.AttentionRing
 import kz.qalqan.app.ui.components.OrnamentPattern
@@ -166,7 +167,7 @@ private fun AlertContent(e: Event, onClose: () -> Unit) {
                 linkVerdict?.findings?.forEach { FindingRow(it) }
                 Box(Modifier.fillMaxWidth().height(1.dp).background(Q.Line))
                 Text(
-                    stringResource(if (e.channel == Channel.CALL) R.string.alert_call_advice else R.string.alert_msg_advice),
+                    stringResource(if (e.channel == Channel.CALL) R.string.alert_call_advice else adviceForType(e.type) ?: R.string.alert_msg_advice),
                     style = MaterialTheme.typography.bodyMedium,
                 )
             }

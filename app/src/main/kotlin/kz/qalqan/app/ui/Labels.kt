@@ -22,6 +22,22 @@ import kz.qalqan.engine.Level
     Level.FRAUD -> R.string.advice_fraud
 }
 
+/** Advice for one scheme; null when the general advice for the level fits. */
+@StringRes fun adviceForType(t: FraudType?): Int? = when (t) {
+    FraudType.DROPPER -> R.string.advice_dropper
+    FraudType.LOAN -> R.string.advice_loan
+    FraudType.PYRAMID -> R.string.advice_pyramid
+    FraudType.SIM_SWAP -> R.string.advice_sim_swap
+    FraudType.IDENTITY -> R.string.advice_identity
+    FraudType.BLACKMAIL -> R.string.advice_blackmail
+    FraudType.DRUG_JOB -> R.string.advice_drug_job
+    else -> null
+}
+
+/** What to tell the user: the scheme's own advice from SUSPICIOUS up, otherwise the level's. */
+@StringRes fun adviceFor(l: Level, t: FraudType?): Int =
+    (if (l >= Level.SUSPICIOUS) adviceForType(t) else null) ?: adviceFor(l)
+
 @StringRes fun channelLabel(c: Channel): Int = when (c) {
     Channel.SMS -> R.string.ch_sms
     Channel.MESSENGER -> R.string.ch_messenger
@@ -45,6 +61,13 @@ import kz.qalqan.engine.Level
     FraudType.QR -> R.string.type_qr
     FraudType.DELIVERY -> R.string.type_delivery
     FraudType.GOV_IMPERSONATION -> R.string.type_gov
+    FraudType.DROPPER -> R.string.type_dropper
+    FraudType.LOAN -> R.string.type_loan
+    FraudType.PYRAMID -> R.string.type_pyramid
+    FraudType.SIM_SWAP -> R.string.type_sim_swap
+    FraudType.IDENTITY -> R.string.type_identity
+    FraudType.BLACKMAIL -> R.string.type_blackmail
+    FraudType.DRUG_JOB -> R.string.type_drug_job
 }
 
 @StringRes fun typeDesc(t: FraudType): Int = when (t) {
@@ -61,6 +84,13 @@ import kz.qalqan.engine.Level
     FraudType.QR -> R.string.type_qr_desc
     FraudType.DELIVERY -> R.string.type_delivery_desc
     FraudType.GOV_IMPERSONATION -> R.string.type_gov_desc
+    FraudType.DROPPER -> R.string.type_dropper_desc
+    FraudType.LOAN -> R.string.type_loan_desc
+    FraudType.PYRAMID -> R.string.type_pyramid_desc
+    FraudType.SIM_SWAP -> R.string.type_sim_swap_desc
+    FraudType.IDENTITY -> R.string.type_identity_desc
+    FraudType.BLACKMAIL -> R.string.type_blackmail_desc
+    FraudType.DRUG_JOB -> R.string.type_drug_job_desc
 }
 
 /** Human sentence for a link or phone finding; null for keyword findings (shown as highlights instead). */

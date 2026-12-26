@@ -28,6 +28,13 @@
     <string name="type_qr">Мошенничество с QR-кодом</string>
     <string name="type_delivery">От имени службы доставки</string>
     <string name="type_gov">От имени госоргана</string>
+    <string name="type_dropper">Дроппер</string>
+    <string name="type_loan">Кредит, займ</string>
+    <string name="type_pyramid">Финансовая пирамида</string>
+    <string name="type_sim_swap">Захват SIM-карты</string>
+    <string name="type_identity">Кража личных данных</string>
+    <string name="type_blackmail">Шантаж</string>
+    <string name="type_drug_job">Работа с наркотиками</string>
     <string name="type_phone_desc">Номер проверяется до звонка</string>
     <string name="type_sms_desc">Текст и ссылка в SMS</string>
     <string name="type_web_desc">Домен открываемой ссылки</string>
@@ -41,16 +48,21 @@
     <string name="type_qr_desc">Ссылка внутри QR-кода</string>
     <string name="type_delivery_desc">Ссылка и оплата от имени курьера</string>
     <string name="type_gov_desc">Угрозы от имени полиции, КНБ, налоговой</string>
+    <string name="type_dropper_desc">Просят отдать карту или счёт</string>
+    <string name="type_loan_desc">Просят перевод, чтобы «закрыть кредит»</string>
+    <string name="type_pyramid_desc">Гарантированный процент, «приведи друга»</string>
+    <string name="type_sim_swap_desc">Просят код от имени оператора</string>
+    <string name="type_identity_desc">Просят удостоверение, ИИН, ЭЦП</string>
+    <string name="type_blackmail_desc">Угрожают разослать фото или видео</string>
+    <string name="type_drug_job_desc">Предлагают стать «тайным курьером»</string>
     <string-array name="next_types">
         <item>Интернет-магазин</item>
         <item>Романтическое</item>
         <item>Недвижимость</item>
         <item>Документы</item>
         <item>Техподдержка</item>
-        <item>Личные данные</item>
         <item>Deepfake</item>
         <item>Email</item>
-        <item>Кредит</item>
     </string-array>
 
     <string name="ch_sms">SMS</string>
@@ -73,7 +85,7 @@
     <string name="action_check_link">Ссылка</string>
 
     <string name="check_title">Проверка сообщения</string>
-    <string name="check_types_link">Распознаёт 13 видов мошенничества</string>
+    <string name="check_types_link">Распознаёт 20 видов мошенничества</string>
     <string name="check_hint">Вставьте сюда подозрительное SMS или письмо</string>
     <string name="check_paste">Вставить</string>
     <string name="check_clear">Очистить</string>
@@ -83,6 +95,13 @@
     <string name="advice_dangerous">Не открывайте ссылку. Проверьте отправителя по официальному номеру.</string>
     <string name="advice_suspicious">Не спешите. Проверьте ссылку и номер.</string>
     <string name="advice_safe">Признаков угрозы не найдено.</string>
+    <string name="advice_dropper">Не отдавайте карту или счёт другому. Если через них пройдут украденные деньги, отвечать будете вы.</string>
+    <string name="advice_loan">Не переводите деньги, чтобы получить или закрыть кредит. Позвоните в банк сами по номеру на карте.</string>
+    <string name="advice_pyramid">Гарантированный высокий доход и «приведи друга» — признаки пирамиды. Не вкладывайте деньги.</string>
+    <string name="advice_sim_swap">Не говорите код SIM или eSIM и цифры из SMS: мошенник заберёт номер и войдёт в банк.</string>
+    <string name="advice_identity">Не отправляйте в чат фото удостоверения, ИИН, ЭЦП или пароль eGov. На вас могут взять кредит.</string>
+    <string name="advice_blackmail">Не платите: потребуют ещё. Не удаляйте переписку, сделайте скриншоты и звоните 102. Вы не виноваты.</string>
+    <string name="advice_drug_job">Это не работа, а признак вовлечения в тяжкое преступление. Не отвечайте, звоните 102.</string>
     <string name="check_legend">Жёлтым — подозрительные слова, красным — опасные.</string>
     <string name="check_link_row">Ссылка: %1$s · %2$d%%</string>
     <string name="check_report">Заявление в 102</string>

@@ -25,20 +25,27 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.KeyboardArrowRight
 import androidx.compose.material.icons.outlined.AccountBalance
+import androidx.compose.material.icons.outlined.Badge
 import androidx.compose.material.icons.outlined.Call
 import androidx.compose.material.icons.outlined.CardGiftcard
 import androidx.compose.material.icons.outlined.Check
 import androidx.compose.material.icons.outlined.CreditCard
+import androidx.compose.material.icons.outlined.CreditScore
 import androidx.compose.material.icons.outlined.CurrencyBitcoin
+import androidx.compose.material.icons.outlined.Dangerous
 import androidx.compose.material.icons.outlined.Forum
+import androidx.compose.material.icons.outlined.Groups
 import androidx.compose.material.icons.outlined.Language
 import androidx.compose.material.icons.outlined.Link
 import androidx.compose.material.icons.outlined.LocalShipping
 import androidx.compose.material.icons.outlined.PersonOff
 import androidx.compose.material.icons.outlined.PriorityHigh
 import androidx.compose.material.icons.outlined.QrCode2
+import androidx.compose.material.icons.outlined.ReportProblem
 import androidx.compose.material.icons.outlined.ShowChart
+import androidx.compose.material.icons.outlined.SimCard
 import androidx.compose.material.icons.outlined.Sms
+import androidx.compose.material.icons.outlined.SwapHoriz
 import androidx.compose.material.icons.outlined.Work
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -144,7 +151,7 @@ fun CheckScreen(nav: NavModel, initial: String) {
                                 stringResource(R.string.check_type, v.type?.let { stringResource(typeLabel(it)) } ?: stringResource(R.string.check_type_none)),
                                 style = MaterialTheme.typography.labelMedium, color = Q.Muted,
                             )
-                            Text(stringResource(adviceFor(v.level)), style = MaterialTheme.typography.bodyMedium)
+                            Text(stringResource(adviceFor(v.level, v.type)), style = MaterialTheme.typography.bodyMedium)
                         }
                     }
                     v.worstLink?.let { l ->
@@ -283,6 +290,13 @@ fun typeIcon(t: FraudType): ImageVector = when (t) {
     FraudType.QR -> Icons.Outlined.QrCode2
     FraudType.DELIVERY -> Icons.Outlined.LocalShipping
     FraudType.GOV_IMPERSONATION -> Icons.Outlined.AccountBalance
+    FraudType.DROPPER -> Icons.Outlined.SwapHoriz
+    FraudType.LOAN -> Icons.Outlined.CreditScore
+    FraudType.PYRAMID -> Icons.Outlined.Groups
+    FraudType.SIM_SWAP -> Icons.Outlined.SimCard
+    FraudType.IDENTITY -> Icons.Outlined.Badge
+    FraudType.BLACKMAIL -> Icons.Outlined.ReportProblem
+    FraudType.DRUG_JOB -> Icons.Outlined.Dangerous
 }
 
 @OptIn(ExperimentalLayoutApi::class)
